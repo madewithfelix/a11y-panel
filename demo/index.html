@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A11y Panel demo</title>
+  <style>
+    :root { --bg: #fafafa; --text: #222; --muted: #666; --card: #fff; --line: #ddd; }
+    body { margin: 0; font: 17px/1.5 Georgia, serif; background: var(--bg); color: var(--text); }
+    header { padding: 24px 16px; background: #24324a; color: #fff; }
+    header h1 { margin: 0; font: 700 28px/1.2 system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 16px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 16px 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .spin { display: inline-block; width: 24px; height: 24px; border: 4px solid #24324a; border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite; vertical-align: middle; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    button.demo { padding: 8px 14px; border-radius: 8px; border: 1px solid #24324a; background: #fff; }
+    img { max-width: 100%; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <header><h1>A11y Panel demo</h1></header>
+  <main>
+    <div class="card">
+      <h2>A paragraph of text</h2>
+      <p>Open the Accessibility button in the corner and try each setting. Your choice is kept in this browser, so it is still there after a reload.</p>
+      <p class="muted">This grey line is the kind of small, low-contrast text that High contrast fixes.</p>
+      <p><a href="#">A link</a> and a <button class="demo" type="button">button</button> to try Highlight focus (press Tab).</p>
+    </div>
+    <div class="card">
+      <h2>Something that moves</h2>
+      <p><span class="spin"></span> Stop animations freezes this spinner.</p>
+    </div>
+    <div class="card">
+      <h2>A picture</h2>
+      <svg viewBox="0 0 400 160" width="400" height="160" role="img" aria-label="Orange sun over green hills">
+        <rect width="400" height="160" fill="#9fd3ff" /><circle cx="300" cy="55" r="30" fill="#ff8a00" />
+        <path d="M0 160 Q100 70 200 130 T400 110 V160 Z" fill="#3c9a4a" />
+      </svg>
+      <p class="muted">Dark mode on a site without its own dark theme inverts the page and puts pictures back.</p>
+    </div>
+  </main>
+  <script src="../a11y-panel.js"></script>
+  <script>A11yPanel.init();</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "@madewithfelix/a11y-panel",
+  "version": "0.1.0",
+  "description": "A small accessibility settings panel for any website: text size, spacing, easy-read font, high contrast, dark mode, stop animations, big cursor, focus highlight, reading guide. One file, no dependencies.",
+  "main": "a11y-panel.js",
+  "browser": "a11y-panel.js",
+  "files": ["a11y-panel.js", "README.md", "LICENSE"],
+  "keywords": ["accessibility", "a11y", "widget", "panel", "wcag", "text size", "dark mode", "high contrast", "dyslexia"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nawanugxilef/a11y-panel.git" },
+  "homepage": "https://github.com/nawanugxilef/a11y-panel#readme",
+  "author": "Made with Felix"
+}
