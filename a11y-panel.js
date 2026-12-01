@@ -1,4 +1,4 @@
-/*! A11y Panel v0.1.0 | MIT License | https://github.com/nawanugxilef/a11y-panel */
+/*! A11y Panel v0.1.0 | MIT License | https://github.com/madewithfelix/a11y-panel */
 /*
  * A small accessibility settings panel for any website. One file, no dependencies, no outside
  * requests. Visitors choose text size, spacing, an easy-read font, high contrast, dark mode,

@@ -7,7 +7,7 @@
   "files": ["a11y-panel.js", "README.md", "LICENSE"],
   "keywords": ["accessibility", "a11y", "widget", "panel", "wcag", "text size", "dark mode", "high contrast", "dyslexia"],
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/nawanugxilef/a11y-panel.git" },
-  "homepage": "https://github.com/nawanugxilef/a11y-panel#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/madewithfelix/a11y-panel.git" },
+  "homepage": "https://github.com/madewithfelix/a11y-panel#readme",
   "author": "Made with Felix"
 }
